@@ -36,7 +36,9 @@ class Client
     private const VALIDATION_RULES = [
         'lines' => ['type' => 'array', 'required' => true],
         'order' => ['type' => 'string', 'required' => false],
-        'caseSensitive' => ['type' => 'boolean', 'required' => false]
+        'caseSensitive' => ['type' => 'boolean', 'required' => false],
+        'natural' => ['type' => 'boolean', 'required' => false],
+        'unique' => ['type' => 'boolean', 'required' => false]
     ];
 
     /**
