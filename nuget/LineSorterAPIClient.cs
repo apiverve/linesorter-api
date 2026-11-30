@@ -69,7 +69,9 @@ namespace APIVerve.API.LineSorter
         {
             { "lines", new ValidationRule { Type = "array", Required = true } },
             { "order", new ValidationRule { Type = "string", Required = false } },
-            { "caseSensitive", new ValidationRule { Type = "boolean", Required = false } }
+            { "caseSensitive", new ValidationRule { Type = "boolean", Required = false } },
+            { "natural", new ValidationRule { Type = "boolean", Required = false } },
+            { "unique", new ValidationRule { Type = "boolean", Required = false } }
         };
 
         /// <summary>Format validation patterns</summary>
