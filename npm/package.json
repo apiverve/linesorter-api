@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/linesorter",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "description": "Line Sorter organizes text by sorting lines alphabetically in ascending or descending order with case-sensitive options.",
   "main": "index.js",
   "types": "index.d.ts",
@@ -41,7 +41,7 @@
     "dotenv": "^16.4.7"
   },
   "dependencies": {
-    "axios": "1.13.2",
+    "axios": "^1.21.1",
     "form-data": "^4.0.1"
   }
 }

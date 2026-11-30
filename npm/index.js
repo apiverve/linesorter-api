@@ -30,7 +30,7 @@ class linesorterWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/linesorter';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"lines":{"type":"array","required":true},"order":{"type":"string","required":false,"default":"asc"},"caseSensitive":{"type":"boolean","required":false,"default":false}};
+        this.validationRules = {"lines":{"type":"array","required":true},"order":{"type":"string","required":false,"default":"asc"},"caseSensitive":{"type":"boolean","required":false,"default":false},"natural":{"type":"boolean","required":false,"default":false},"unique":{"type":"boolean","required":false,"default":false}};
     }
 
     /**
