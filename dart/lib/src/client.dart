@@ -52,6 +52,8 @@ final _formatPatterns = {
 /// * [lines] (required) - Array of text lines to sort (max 10,000)
 /// * [order] - Sort order
 /// * [caseSensitive] - Enable case-sensitive sorting
+/// * [natural] - Natural (numeric-aware) order: runs of digits compare as numbers, so item2 sorts before item10
+/// * [unique] - Remove duplicate lines before sorting (case-insensitive unless caseSensitive is true); the first spelling is kept
 class LinesorterClient {
   final String apiKey;
   final String baseUrl;
@@ -62,6 +64,8 @@ class LinesorterClient {
     'lines': ValidationRule(type: 'array', required: true),
     'order': ValidationRule(type: 'string', required: false),
     'caseSensitive': ValidationRule(type: 'boolean', required: false),
+    'natural': ValidationRule(type: 'boolean', required: false),
+    'unique': ValidationRule(type: 'boolean', required: false),
   };
 
   LinesorterClient(this.apiKey, {
