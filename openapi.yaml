@@ -74,6 +74,16 @@ paths:
                 caseSensitive:
                   type: boolean
                   description: Enable case-sensitive sorting
+                natural:
+                  type: boolean
+                  description: >-
+                    Natural (numeric-aware) order: runs of digits compare as
+                    numbers, so item2 sorts before item10
+                unique:
+                  type: boolean
+                  description: >-
+                    Remove duplicate lines before sorting (case-insensitive
+                    unless caseSensitive is true); the first spelling is kept
               required:
                 - lines
 components:
