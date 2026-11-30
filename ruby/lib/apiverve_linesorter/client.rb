@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'lines' => { type: 'array', required: true }, 'order' => { type: 'string', required: false }, 'caseSensitive' => { type: 'boolean', required: false } }
+      VALIDATION_RULES = { 'lines' => { type: 'array', required: true }, 'order' => { type: 'string', required: false }, 'caseSensitive' => { type: 'boolean', required: false }, 'natural' => { type: 'boolean', required: false }, 'unique' => { type: 'boolean', required: false } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {
